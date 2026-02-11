@@ -1,5 +1,8 @@
 # Website
 
+[中文](./README.zh-CN.md) | English
+
+
 Apache Answer official website is built using [Docusaurus](https://docusaurus.io/), and we use [pnpm](https://pnpm.io/) to manage dependencies.
 
 ```txt
